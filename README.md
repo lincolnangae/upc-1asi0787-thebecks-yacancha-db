@@ -14,13 +14,13 @@ Repositorio de artefactos y scripts de base de datos (SQL Server y MongoDB) del 
 
 ## Integrantes del Equipo
 
-| Código | Apellidos y Nombres | Carrera |
-| :--- | :--- | :--- |
-| `U20251G186` | Aranda Eugenio, Lincoln Angel | Ingeniería de Software |
-| `U202511712` | Campana Rojas, Alejandro | Ingeniería de Software |
-| `U202511777` | Hervias Muedas, Luis Augusto | Ingeniería de Software |
-| `U20251G510` | Ortiz Saavedra, Sebastian Osvaldo | Ingeniería de Software |
-| `U20251G609` | Trujillo Cuya, Handerson Ismael | Ingeniería de Software |
+| Apellidos y Nombres | Carrera |
+| :--- | :--- |
+| Aranda Eugenio, Angel | Ingeniería de Software |
+| Campana Rojas, Alejandro | Ingeniería de Software |
+| Hervias Muedas, Luis | Ingeniería de Software |
+| Ortiz Saavedra, Sebastian | Ingeniería de Software |
+| Trujillo Cuya, Handerson | Ingeniería de Software |
 
 ## Estructura de Carpetas
 
