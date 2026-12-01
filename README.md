@@ -9,8 +9,6 @@ Repositorio de artefactos y scripts de base de datos (SQL Server y MongoDB) del 
 | **Universidad** | Universidad Peruana de Ciencias Aplicadas (UPC) |
 | **Curso** | 1ASI0787 - Base de Datos |
 | **Período** | 2026-20 |
-| **NRC** | 7929 |
-| **Docente** | Diego Rojas Sihuay |
 | **Startup** | The Becks |
 | **Producto** | Ya Cancha! |
 
