@@ -1,0 +1,1139 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dineug/erd-editor/main/json-schema/schema.json",
+  "version": "3.0.0",
+  "settings": {
+    "originX": 0,
+    "originY": 0,
+    "zoomLevel": 1,
+    "show": 301,
+    "database": 2,
+    "databaseName": "YaCancha_DB",
+    "canvasType": "ERD",
+    "language": 1,
+    "tableNameCase": 4,
+    "columnNameCase": 2,
+    "bracketType": 1,
+    "relationshipDataTypeSync": true,
+    "columnOrder": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "maxWidthComment": -1,
+    "lockSettings": 63
+  },
+  "doc": {
+    "tableIds": [
+      "tbl_rol",
+      "tbl_usu",
+      "tbl_com",
+      "tbl_can",
+      "tbl_res",
+      "tbl_pag",
+      "tbl_ser",
+      "tbl_det",
+      "tbl_tor",
+      "tbl_equ",
+      "tbl_jug",
+      "tbl_par"
+    ],
+    "relationshipIds": [
+      "rel_rol_usu",
+      "rel_usu_com",
+      "rel_com_can",
+      "rel_usu_res",
+      "rel_can_res",
+      "rel_res_pag",
+      "rel_res_det",
+      "rel_ser_det",
+      "rel_com_tor",
+      "rel_tor_equ",
+      "rel_usu_equ",
+      "rel_equ_jug",
+      "rel_can_par",
+      "rel_eql_par",
+      "rel_eqv_par"
+    ]
+  },
+  "collections": {
+    "tableEntities": {
+      "tbl_can": {
+        "id": "tbl_can",
+        "name": "Cancha",
+        "columnIds": [
+          "col_can_id",
+          "col_can_com_id",
+          "col_can_nom",
+          "col_can_sup",
+          "col_can_for",
+          "col_can_tar",
+          "col_can_est"
+        ],
+        "ui": {
+          "x": 307.8832,
+          "y": 551.9606
+        }
+      },
+      "tbl_com": {
+        "id": "tbl_com",
+        "name": "ComplejoDeportivo",
+        "columnIds": [
+          "col_com_id",
+          "col_com_adm_id",
+          "col_com_nom",
+          "col_com_dis",
+          "col_com_dir",
+          "col_com_lat",
+          "col_com_lon",
+          "col_com_tel"
+        ],
+        "ui": {
+          "x": -89.8199,
+          "y": 75.2006
+        }
+      },
+      "tbl_det": {
+        "id": "tbl_det",
+        "name": "DetalleReservaServicio",
+        "columnIds": [
+          "col_det_id",
+          "col_det_res_id",
+          "col_det_ser_id",
+          "col_det_can",
+          "col_det_sub"
+        ],
+        "ui": {
+          "x": 390.3962,
+          "y": 792.3961
+        }
+      },
+      "tbl_equ": {
+        "id": "tbl_equ",
+        "name": "Equipo",
+        "columnIds": [
+          "col_equ_id",
+          "col_equ_tor_id",
+          "col_equ_cap_id",
+          "col_equ_nom",
+          "col_equ_pun"
+        ],
+        "ui": {
+          "x": 1199.3069,
+          "y": 11.597
+        }
+      },
+      "tbl_jug": {
+        "id": "tbl_jug",
+        "name": "Jugador",
+        "columnIds": [
+          "col_jug_id",
+          "col_jug_equ_id",
+          "col_jug_nom",
+          "col_jug_ape",
+          "col_jug_cam",
+          "col_jug_pos",
+          "col_jug_gol"
+        ],
+        "ui": {
+          "x": 1519.1058,
+          "y": 247.766
+        }
+      },
+      "tbl_pag": {
+        "id": "tbl_pag",
+        "name": "Pago",
+        "columnIds": [
+          "col_pag_id",
+          "col_pag_res_id",
+          "col_pag_met",
+          "col_pag_mon",
+          "col_pag_cod",
+          "col_pag_fec",
+          "col_pag_url",
+          "col_pag_est"
+        ],
+        "ui": {
+          "x": 1400.2379,
+          "y": 612.7082
+        }
+      },
+      "tbl_par": {
+        "id": "tbl_par",
+        "name": "Partido",
+        "columnIds": [
+          "col_par_id",
+          "col_par_can_id",
+          "col_par_eql_id",
+          "col_par_eqv_id",
+          "col_par_fec",
+          "col_par_hor",
+          "col_par_gol_loc",
+          "col_par_gol_vis",
+          "col_par_est"
+        ],
+        "ui": {
+          "x": 1210.5612,
+          "y": 330.0798
+        }
+      },
+      "tbl_res": {
+        "id": "tbl_res",
+        "name": "Reserva",
+        "columnIds": [
+          "col_res_id",
+          "col_res_cod",
+          "col_res_usu_id",
+          "col_res_can_id",
+          "col_res_fec_par",
+          "col_res_hor_ini",
+          "col_res_hor_fin",
+          "col_res_mon_tot",
+          "col_res_mon_ade",
+          "col_res_sal_pen",
+          "col_res_est",
+          "col_res_fec_cre",
+          "col_res_fec_exp"
+        ],
+        "ui": {
+          "x": 964.0193,
+          "y": 639.0106
+        }
+      },
+      "tbl_rol": {
+        "id": "tbl_rol",
+        "name": "Rol",
+        "columnIds": [
+          "col_rol_id",
+          "col_rol_nom",
+          "col_rol_desc"
+        ],
+        "ui": {
+          "x": 686.0052,
+          "y": 87.7228
+        }
+      },
+      "tbl_ser": {
+        "id": "tbl_ser",
+        "name": "ServicioAdicional",
+        "columnIds": [
+          "col_ser_id",
+          "col_ser_nom",
+          "col_ser_tar"
+        ],
+        "ui": {
+          "x": -60.3385,
+          "y": 716.5729
+        }
+      },
+      "tbl_tor": {
+        "id": "tbl_tor",
+        "name": "Torneo",
+        "columnIds": [
+          "col_tor_id",
+          "col_tor_com_id",
+          "col_tor_nom",
+          "col_tor_ini",
+          "col_tor_fin",
+          "col_tor_cos",
+          "col_tor_max",
+          "col_tor_est"
+        ],
+        "ui": {
+          "x": 385.166,
+          "y": -155.4853
+        }
+      },
+      "tbl_usu": {
+        "id": "tbl_usu",
+        "name": "Usuario",
+        "columnIds": [
+          "col_usu_id",
+          "col_usu_rol_id",
+          "col_usu_nom",
+          "col_usu_ape",
+          "col_usu_cor",
+          "col_usu_tel",
+          "col_usu_cla",
+          "col_usu_fec"
+        ],
+        "ui": {
+          "x": 365.3663,
+          "y": 282.3506
+        }
+      }
+    },
+    "tableColumnEntities": {
+      "col_can_com_id": {
+        "id": "col_can_com_id",
+        "tableId": "tbl_can",
+        "name": "id_complejo",
+        "dataType": "INT",
+        "options": 8
+      },
+      "col_can_est": {
+        "id": "col_can_est",
+        "tableId": "tbl_can",
+        "name": "estado_operativo",
+        "dataType": "VARCHAR(50)",
+        "options": 8
+      },
+      "col_can_for": {
+        "id": "col_can_for",
+        "tableId": "tbl_can",
+        "name": "tipo_formato",
+        "dataType": "VARCHAR(50)",
+        "options": 8
+      },
+      "col_can_id": {
+        "id": "col_can_id",
+        "tableId": "tbl_can",
+        "name": "id_cancha",
+        "dataType": "INT",
+        "options": 11
+      },
+      "col_can_nom": {
+        "id": "col_can_nom",
+        "tableId": "tbl_can",
+        "name": "nombre_numero",
+        "dataType": "VARCHAR(100)",
+        "options": 8
+      },
+      "col_can_sup": {
+        "id": "col_can_sup",
+        "tableId": "tbl_can",
+        "name": "tipo_superficie",
+        "dataType": "VARCHAR(50)",
+        "options": 8
+      },
+      "col_can_tar": {
+        "id": "col_can_tar",
+        "tableId": "tbl_can",
+        "name": "tarifa_hora_base",
+        "dataType": "DECIMAL(10,2)",
+        "options": 8
+      },
+      "col_com_adm_id": {
+        "id": "col_com_adm_id",
+        "tableId": "tbl_com",
+        "name": "id_administrador",
+        "dataType": "INT",
+        "options": 8
+      },
+      "col_com_dir": {
+        "id": "col_com_dir",
+        "tableId": "tbl_com",
+        "name": "direccion",
+        "dataType": "VARCHAR(255)",
+        "options": 8
+      },
+      "col_com_dis": {
+        "id": "col_com_dis",
+        "tableId": "tbl_com",
+        "name": "distrito",
+        "dataType": "VARCHAR(100)",
+        "options": 8
+      },
+      "col_com_id": {
+        "id": "col_com_id",
+        "tableId": "tbl_com",
+        "name": "id_complejo",
+        "dataType": "INT",
+        "options": 11
+      },
+      "col_com_lat": {
+        "id": "col_com_lat",
+        "tableId": "tbl_com",
+        "name": "latitud",
+        "dataType": "DECIMAL(10,8)",
+        "options": 0
+      },
+      "col_com_lon": {
+        "id": "col_com_lon",
+        "tableId": "tbl_com",
+        "name": "longitud",
+        "dataType": "DECIMAL(11,8)",
+        "options": 0
+      },
+      "col_com_nom": {
+        "id": "col_com_nom",
+        "tableId": "tbl_com",
+        "name": "nombre_comercial",
+        "dataType": "VARCHAR(150)",
+        "options": 8
+      },
+      "col_com_tel": {
+        "id": "col_com_tel",
+        "tableId": "tbl_com",
+        "name": "telefono_contacto",
+        "dataType": "VARCHAR(20)",
+        "options": 0
+      },
+      "col_det_can": {
+        "id": "col_det_can",
+        "tableId": "tbl_det",
+        "name": "cantidad_servicio",
+        "dataType": "INT",
+        "options": 8
+      },
+      "col_det_id": {
+        "id": "col_det_id",
+        "tableId": "tbl_det",
+        "name": "id_detalle",
+        "dataType": "INT",
+        "options": 11
+      },
+      "col_det_res_id": {
+        "id": "col_det_res_id",
+        "tableId": "tbl_det",
+        "name": "id_reserva",
+        "dataType": "INT",
+        "options": 8
+      },
+      "col_det_ser_id": {
+        "id": "col_det_ser_id",
+        "tableId": "tbl_det",
+        "name": "id_servicio",
+        "dataType": "INT",
+        "options": 8
+      },
+      "col_det_sub": {
+        "id": "col_det_sub",
+        "tableId": "tbl_det",
+        "name": "subtotal",
+        "dataType": "DECIMAL(10,2)",
+        "options": 8
+      },
+      "col_equ_cap_id": {
+        "id": "col_equ_cap_id",
+        "tableId": "tbl_equ",
+        "name": "id_capitan",
+        "dataType": "INT",
+        "options": 8
+      },
+      "col_equ_id": {
+        "id": "col_equ_id",
+        "tableId": "tbl_equ",
+        "name": "id_equipo",
+        "dataType": "INT",
+        "options": 11
+      },
+      "col_equ_nom": {
+        "id": "col_equ_nom",
+        "tableId": "tbl_equ",
+        "name": "nombre_equipo",
+        "dataType": "VARCHAR(100)",
+        "options": 8
+      },
+      "col_equ_pun": {
+        "id": "col_equ_pun",
+        "tableId": "tbl_equ",
+        "name": "puntos_acumulados",
+        "dataType": "INT",
+        "default": "0",
+        "options": 8
+      },
+      "col_equ_tor_id": {
+        "id": "col_equ_tor_id",
+        "tableId": "tbl_equ",
+        "name": "id_torneo",
+        "dataType": "INT",
+        "options": 8
+      },
+      "col_jug_ape": {
+        "id": "col_jug_ape",
+        "tableId": "tbl_jug",
+        "name": "apellidos",
+        "dataType": "VARCHAR(100)",
+        "options": 8
+      },
+      "col_jug_cam": {
+        "id": "col_jug_cam",
+        "tableId": "tbl_jug",
+        "name": "numero_camiseta",
+        "dataType": "INT",
+        "options": 0
+      },
+      "col_jug_equ_id": {
+        "id": "col_jug_equ_id",
+        "tableId": "tbl_jug",
+        "name": "id_equipo",
+        "dataType": "INT",
+        "options": 8
+      },
+      "col_jug_gol": {
+        "id": "col_jug_gol",
+        "tableId": "tbl_jug",
+        "name": "goles_anotados",
+        "dataType": "INT",
+        "default": "0",
+        "options": 8
+      },
+      "col_jug_id": {
+        "id": "col_jug_id",
+        "tableId": "tbl_jug",
+        "name": "id_jugador",
+        "dataType": "INT",
+        "options": 11
+      },
+      "col_jug_nom": {
+        "id": "col_jug_nom",
+        "tableId": "tbl_jug",
+        "name": "nombres",
+        "dataType": "VARCHAR(100)",
+        "options": 8
+      },
+      "col_jug_pos": {
+        "id": "col_jug_pos",
+        "tableId": "tbl_jug",
+        "name": "posicion",
+        "dataType": "VARCHAR(50)",
+        "options": 0
+      },
+      "col_pag_cod": {
+        "id": "col_pag_cod",
+        "tableId": "tbl_pag",
+        "name": "codigo_operacion",
+        "dataType": "VARCHAR(100)",
+        "options": 8
+      },
+      "col_pag_est": {
+        "id": "col_pag_est",
+        "tableId": "tbl_pag",
+        "name": "estado_pago",
+        "dataType": "VARCHAR(50)",
+        "options": 8
+      },
+      "col_pag_fec": {
+        "id": "col_pag_fec",
+        "tableId": "tbl_pag",
+        "name": "fecha_pago",
+        "dataType": "DATETIME",
+        "default": "GETDATE()",
+        "options": 8
+      },
+      "col_pag_id": {
+        "id": "col_pag_id",
+        "tableId": "tbl_pag",
+        "name": "id_pago",
+        "dataType": "INT",
+        "options": 11
+      },
+      "col_pag_met": {
+        "id": "col_pag_met",
+        "tableId": "tbl_pag",
+        "name": "metodo_pago",
+        "dataType": "VARCHAR(50)",
+        "options": 8
+      },
+      "col_pag_mon": {
+        "id": "col_pag_mon",
+        "tableId": "tbl_pag",
+        "name": "monto",
+        "dataType": "DECIMAL(10,2)",
+        "options": 8
+      },
+      "col_pag_res_id": {
+        "id": "col_pag_res_id",
+        "tableId": "tbl_pag",
+        "name": "id_reserva",
+        "dataType": "INT",
+        "options": 8
+      },
+      "col_pag_url": {
+        "id": "col_pag_url",
+        "tableId": "tbl_pag",
+        "name": "url_comprobante",
+        "dataType": "VARCHAR(255)",
+        "options": 0
+      },
+      "col_par_can_id": {
+        "id": "col_par_can_id",
+        "tableId": "tbl_par",
+        "name": "id_cancha",
+        "dataType": "INT",
+        "options": 8
+      },
+      "col_par_eql_id": {
+        "id": "col_par_eql_id",
+        "tableId": "tbl_par",
+        "name": "id_equipo_local",
+        "dataType": "INT",
+        "options": 8
+      },
+      "col_par_eqv_id": {
+        "id": "col_par_eqv_id",
+        "tableId": "tbl_par",
+        "name": "id_equipo_visitante",
+        "dataType": "INT",
+        "options": 8
+      },
+      "col_par_est": {
+        "id": "col_par_est",
+        "tableId": "tbl_par",
+        "name": "estado_partido",
+        "dataType": "VARCHAR(50)",
+        "options": 8
+      },
+      "col_par_fec": {
+        "id": "col_par_fec",
+        "tableId": "tbl_par",
+        "name": "fecha_partido",
+        "dataType": "DATE",
+        "options": 8
+      },
+      "col_par_gol_loc": {
+        "id": "col_par_gol_loc",
+        "tableId": "tbl_par",
+        "name": "goles_local",
+        "dataType": "INT",
+        "default": "0",
+        "options": 0
+      },
+      "col_par_gol_vis": {
+        "id": "col_par_gol_vis",
+        "tableId": "tbl_par",
+        "name": "goles_visitante",
+        "dataType": "INT",
+        "default": "0",
+        "options": 0
+      },
+      "col_par_hor": {
+        "id": "col_par_hor",
+        "tableId": "tbl_par",
+        "name": "hora_partido",
+        "dataType": "TIME",
+        "options": 8
+      },
+      "col_par_id": {
+        "id": "col_par_id",
+        "tableId": "tbl_par",
+        "name": "id_partido",
+        "dataType": "INT",
+        "options": 11
+      },
+      "col_res_can_id": {
+        "id": "col_res_can_id",
+        "tableId": "tbl_res",
+        "name": "id_cancha",
+        "dataType": "INT",
+        "options": 8
+      },
+      "col_res_cod": {
+        "id": "col_res_cod",
+        "tableId": "tbl_res",
+        "name": "codigo_reserva",
+        "dataType": "VARCHAR(20)",
+        "options": 12
+      },
+      "col_res_est": {
+        "id": "col_res_est",
+        "tableId": "tbl_res",
+        "name": "estado_reserva",
+        "dataType": "VARCHAR(50)",
+        "options": 8
+      },
+      "col_res_fec_cre": {
+        "id": "col_res_fec_cre",
+        "tableId": "tbl_res",
+        "name": "fecha_creacion",
+        "dataType": "DATETIME",
+        "default": "GETDATE()",
+        "options": 8
+      },
+      "col_res_fec_exp": {
+        "id": "col_res_fec_exp",
+        "tableId": "tbl_res",
+        "name": "fecha_expiracion_bloqueo",
+        "dataType": "DATETIME",
+        "options": 0
+      },
+      "col_res_fec_par": {
+        "id": "col_res_fec_par",
+        "tableId": "tbl_res",
+        "name": "fecha_partido",
+        "dataType": "DATE",
+        "options": 8
+      },
+      "col_res_hor_fin": {
+        "id": "col_res_hor_fin",
+        "tableId": "tbl_res",
+        "name": "hora_fin",
+        "dataType": "TIME",
+        "options": 8
+      },
+      "col_res_hor_ini": {
+        "id": "col_res_hor_ini",
+        "tableId": "tbl_res",
+        "name": "hora_inicio",
+        "dataType": "TIME",
+        "options": 8
+      },
+      "col_res_id": {
+        "id": "col_res_id",
+        "tableId": "tbl_res",
+        "name": "id_reserva",
+        "dataType": "INT",
+        "options": 11
+      },
+      "col_res_mon_ade": {
+        "id": "col_res_mon_ade",
+        "tableId": "tbl_res",
+        "name": "monto_adelantado",
+        "dataType": "DECIMAL(10,2)",
+        "options": 8
+      },
+      "col_res_mon_tot": {
+        "id": "col_res_mon_tot",
+        "tableId": "tbl_res",
+        "name": "monto_total",
+        "dataType": "DECIMAL(10,2)",
+        "options": 8
+      },
+      "col_res_sal_pen": {
+        "id": "col_res_sal_pen",
+        "tableId": "tbl_res",
+        "name": "saldo_pendiente",
+        "dataType": "DECIMAL(10,2)",
+        "options": 8
+      },
+      "col_res_usu_id": {
+        "id": "col_res_usu_id",
+        "tableId": "tbl_res",
+        "name": "id_usuario",
+        "dataType": "INT",
+        "options": 8
+      },
+      "col_rol_desc": {
+        "id": "col_rol_desc",
+        "tableId": "tbl_rol",
+        "name": "descripcion",
+        "dataType": "VARCHAR(255)",
+        "options": 0
+      },
+      "col_rol_id": {
+        "id": "col_rol_id",
+        "tableId": "tbl_rol",
+        "name": "id_rol",
+        "dataType": "INT",
+        "options": 11
+      },
+      "col_rol_nom": {
+        "id": "col_rol_nom",
+        "tableId": "tbl_rol",
+        "name": "nombre_rol",
+        "dataType": "VARCHAR(50)",
+        "options": 8
+      },
+      "col_ser_id": {
+        "id": "col_ser_id",
+        "tableId": "tbl_ser",
+        "name": "id_servicio",
+        "dataType": "INT",
+        "options": 11
+      },
+      "col_ser_nom": {
+        "id": "col_ser_nom",
+        "tableId": "tbl_ser",
+        "name": "nombre_servicio",
+        "dataType": "VARCHAR(150)",
+        "options": 8
+      },
+      "col_ser_tar": {
+        "id": "col_ser_tar",
+        "tableId": "tbl_ser",
+        "name": "tarifa",
+        "dataType": "DECIMAL(10,2)",
+        "options": 8
+      },
+      "col_tor_com_id": {
+        "id": "col_tor_com_id",
+        "tableId": "tbl_tor",
+        "name": "id_complejo",
+        "dataType": "INT",
+        "options": 8
+      },
+      "col_tor_cos": {
+        "id": "col_tor_cos",
+        "tableId": "tbl_tor",
+        "name": "costo_inscripcion",
+        "dataType": "DECIMAL(10,2)",
+        "options": 8
+      },
+      "col_tor_est": {
+        "id": "col_tor_est",
+        "tableId": "tbl_tor",
+        "name": "estado",
+        "dataType": "VARCHAR(50)",
+        "options": 8
+      },
+      "col_tor_fin": {
+        "id": "col_tor_fin",
+        "tableId": "tbl_tor",
+        "name": "fecha_fin",
+        "dataType": "DATE",
+        "options": 8
+      },
+      "col_tor_id": {
+        "id": "col_tor_id",
+        "tableId": "tbl_tor",
+        "name": "id_torneo",
+        "dataType": "INT",
+        "options": 11
+      },
+      "col_tor_ini": {
+        "id": "col_tor_ini",
+        "tableId": "tbl_tor",
+        "name": "fecha_inicio",
+        "dataType": "DATE",
+        "options": 8
+      },
+      "col_tor_max": {
+        "id": "col_tor_max",
+        "tableId": "tbl_tor",
+        "name": "max_equipos",
+        "dataType": "INT",
+        "options": 8
+      },
+      "col_tor_nom": {
+        "id": "col_tor_nom",
+        "tableId": "tbl_tor",
+        "name": "nombre_torneo",
+        "dataType": "VARCHAR(150)",
+        "options": 8
+      },
+      "col_usu_ape": {
+        "id": "col_usu_ape",
+        "tableId": "tbl_usu",
+        "name": "apellidos",
+        "dataType": "VARCHAR(100)",
+        "options": 8
+      },
+      "col_usu_cla": {
+        "id": "col_usu_cla",
+        "tableId": "tbl_usu",
+        "name": "clave_hash",
+        "dataType": "VARCHAR(255)",
+        "options": 8
+      },
+      "col_usu_cor": {
+        "id": "col_usu_cor",
+        "tableId": "tbl_usu",
+        "name": "correo",
+        "dataType": "VARCHAR(150)",
+        "options": 12
+      },
+      "col_usu_fec": {
+        "id": "col_usu_fec",
+        "tableId": "tbl_usu",
+        "name": "fecha_registro",
+        "dataType": "DATETIME",
+        "default": "GETDATE()",
+        "options": 8
+      },
+      "col_usu_id": {
+        "id": "col_usu_id",
+        "tableId": "tbl_usu",
+        "name": "id_usuario",
+        "dataType": "INT",
+        "options": 11
+      },
+      "col_usu_nom": {
+        "id": "col_usu_nom",
+        "tableId": "tbl_usu",
+        "name": "nombres",
+        "dataType": "VARCHAR(100)",
+        "options": 8
+      },
+      "col_usu_rol_id": {
+        "id": "col_usu_rol_id",
+        "tableId": "tbl_usu",
+        "name": "id_rol",
+        "dataType": "INT",
+        "options": 8
+      },
+      "col_usu_tel": {
+        "id": "col_usu_tel",
+        "tableId": "tbl_usu",
+        "name": "telefono",
+        "dataType": "VARCHAR(20)",
+        "options": 8
+      }
+    },
+    "relationshipEntities": {
+      "rel_can_par": {
+        "id": "rel_can_par",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_can",
+          "columnIds": [
+            "col_can_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_par",
+          "columnIds": [
+            "col_par_can_id"
+          ]
+        }
+      },
+      "rel_can_res": {
+        "id": "rel_can_res",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_can",
+          "columnIds": [
+            "col_can_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_res",
+          "columnIds": [
+            "col_res_can_id"
+          ]
+        }
+      },
+      "rel_com_can": {
+        "id": "rel_com_can",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_com",
+          "columnIds": [
+            "col_com_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_can",
+          "columnIds": [
+            "col_can_com_id"
+          ]
+        }
+      },
+      "rel_com_tor": {
+        "id": "rel_com_tor",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_com",
+          "columnIds": [
+            "col_com_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_tor",
+          "columnIds": [
+            "col_tor_com_id"
+          ]
+        }
+      },
+      "rel_eql_par": {
+        "id": "rel_eql_par",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_equ",
+          "columnIds": [
+            "col_equ_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_par",
+          "columnIds": [
+            "col_par_eql_id"
+          ]
+        }
+      },
+      "rel_equ_jug": {
+        "id": "rel_equ_jug",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_equ",
+          "columnIds": [
+            "col_equ_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_jug",
+          "columnIds": [
+            "col_jug_equ_id"
+          ]
+        }
+      },
+      "rel_eqv_par": {
+        "id": "rel_eqv_par",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_equ",
+          "columnIds": [
+            "col_equ_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_par",
+          "columnIds": [
+            "col_par_eqv_id"
+          ]
+        }
+      },
+      "rel_res_det": {
+        "id": "rel_res_det",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_res",
+          "columnIds": [
+            "col_res_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_det",
+          "columnIds": [
+            "col_det_res_id"
+          ]
+        }
+      },
+      "rel_res_pag": {
+        "id": "rel_res_pag",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_res",
+          "columnIds": [
+            "col_res_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_pag",
+          "columnIds": [
+            "col_pag_res_id"
+          ]
+        }
+      },
+      "rel_rol_usu": {
+        "id": "rel_rol_usu",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_rol",
+          "columnIds": [
+            "col_rol_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_usu",
+          "columnIds": [
+            "col_usu_rol_id"
+          ]
+        }
+      },
+      "rel_ser_det": {
+        "id": "rel_ser_det",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_ser",
+          "columnIds": [
+            "col_ser_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_det",
+          "columnIds": [
+            "col_det_ser_id"
+          ]
+        }
+      },
+      "rel_tor_equ": {
+        "id": "rel_tor_equ",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_tor",
+          "columnIds": [
+            "col_tor_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_equ",
+          "columnIds": [
+            "col_equ_tor_id"
+          ]
+        }
+      },
+      "rel_usu_com": {
+        "id": "rel_usu_com",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_usu",
+          "columnIds": [
+            "col_usu_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_com",
+          "columnIds": [
+            "col_com_adm_id"
+          ]
+        }
+      },
+      "rel_usu_equ": {
+        "id": "rel_usu_equ",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_usu",
+          "columnIds": [
+            "col_usu_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_equ",
+          "columnIds": [
+            "col_equ_cap_id"
+          ]
+        }
+      },
+      "rel_usu_res": {
+        "id": "rel_usu_res",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_usu",
+          "columnIds": [
+            "col_usu_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_res",
+          "columnIds": [
+            "col_res_usu_id"
+          ]
+        }
+      }
+    }
+  }
+}
